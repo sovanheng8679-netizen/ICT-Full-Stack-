@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- array&Obj -->
+    <script>
+        let subjects = ["HTML", "CSS", "JavaScript"];
+        console.log(subjects[2]);
+        console.log(subjects.length);
+        console.log(subjects[subjects.length - 2]);
+
+        subjects[1] = "Bootstrap";
+        console.log(subjects[1]);
+
+        subjects.push("React Js");
+        console.log(subjects);
+
+        subjects.pop();
+        console.log(subjects);
+
+        //Obj
+        const student = { name: "Sovannheng", age: 20, isPassed: true };
+        let result = student.name;
+        console.log(result);
+        console.log(student["age"]);
+        student.name = "Sovannheng Phatt";
+        console.log(student.name);
+
+        // Nested objects and arrays
+
+        const student2 = {
+            id: 1,
+            name: "Sovannheng",
+            address: { city: "Liverpool", country: "UK" },
+            subjects: ["HTML", "CSS", "JavaScript", "Laravel", "MySQL"]
+        };
+        console.log(student2.address.city);
+        console.log(student2.subjects[3]);
+
+        let student3 = {
+            id: 2,
+            name: "Seavheng",
+            address: { city: "Siem Reap", country: "Cambodia" },
+            subjects: ["HTML", "CSS", "JavaScript", "Laravel", "MySQL"]
+        };
+        console.log(student3.address.city);
+        console.log(student3.address.country);
+        console.log(student3.subjects[4]);
+        console.log(student3.subjects[2]);
+
+        let students = [
+            {id: 1, name:"Sovannheng", age:20},
+            {id: 2, name:"Seavheng", age:21},
+            {id: 3, name:"Pheaktra", age:20}
+        ];
+        let studentAge = students.map(student => student.age);
+        console.log(studentAge);
+
+        //filter
+        const studentFilter = students.filter(student => student.age >= 21);
+        console.log(studentFilter);
+
+        //Find
+        const found = students.find(student => student.name ==="Seavheng");
+        console.log(found);
+        const found2 = students.find(student => student.age === 20);
+        console.log(found2);
+    </script>
+</body>
+
+</html>
